@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#0a0c0e">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes">
+<title>Soft Wash</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='15' fill='%2378bfe0'/><circle cx='11' cy='11' r='4' fill='white'/></svg>">
+  <script type="module" crossorigin src="./assets/index-9FysQP-P.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BIxNCRt7.css">
+</head>
+<body>
+<canvas id="view" aria-label="Car detailing studio"></canvas>
+<div id="load"><p>Filling the buckets</p><i><b id="loadbar"></b></i></div>
+
+<main id="menu" hidden>
+  <div class="menu-in">
+    <h1>Soft Wash</h1>
+    <p class="lead">One filthy off-roader, a warm studio and nowhere to be.</p>
+    <fieldset><legend>Car</legend><div class="seg" id="cars"></div></fieldset>
+    <fieldset><legend>Paint <span id="paintname"></span></legend><div class="paints" id="paints"></div></fieldset>
+    <fieldset><legend>What to clean</legend><div class="seg" id="jobs"></div></fieldset>
+    <fieldset><legend>How dirty</legend><div class="seg" id="dirts"></div></fieldset>
+    <fieldset><legend>Tool size</legend><div class="seg" id="paces"></div></fieldset>
+    <button class="go" id="start">Start washing</button>
+    <button class="link" id="gfx"></button>
+  </div>
+</main>
+
+<div id="hud" hidden>
+  <section id="guide" aria-live="polite">
+    <div class="g-top"><span id="g-step"></span><span id="g-pct"></span></div>
+    <h2 id="g-title"></h2>
+    <div class="bar"><b id="g-bar"></b></div>
+    <p id="g-text"></p><p id="g-tip"></p>
+  </section>
+  <nav id="top">
+    <button id="b-spot" aria-pressed="false" title="Show missed spots (H)"><svg viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.500 12 18.500 2.500 12 2.500 12Z"/><circle cx="12" cy="12" r="3"/></svg><span>Missed spots</span></button>
+    <button id="b-sound" aria-label="Sound" title="Sound (M)"><svg viewBox="0 0 24 24"><path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500Z"/><path class="wave" d="M15.500 9a4.200 4.200 0 0 1 0 6M18 6.500a8 8 0 0 1 0 11"/></svg></button>
+    <button id="b-help" aria-label="Controls" title="Controls"><svg viewBox="0 0 24 24"><path d="M8.800 9.200a3.200 3.200 0 1 1 4.700 2.900c-1 .6-1.500 1.100-1.500 2.400"/><circle cx="12" cy="18" r=".6"/></svg></button>
+    <button id="b-menu" aria-label="Back to menu" title="Menu"><svg viewBox="0 0 24 24"><path d="M4.500 7h15M4.500 12h15M4.500 17h15"/></svg></button>
+  </nav>
+  <div id="toast" role="status"></div>
+  <div id="done-flash" role="status"></div>
+  <div id="stick"><i></i></div>
+  <nav id="seats" aria-label="Where to sit" hidden></nav>
+  <nav id="dock" aria-label="Tools"></nav>
+</div>
+
+<dialog id="help"><h2>Controls</h2><dl id="helplist"></dl><button class="go" id="helpok">Got it</button></dialog>
+<dialog id="leave"><h2>Leave this car?</h2><p>Your progress on it will be lost.</p><div class="row"><button class="go" id="stay">Keep washing</button><button class="link" id="quit">Back to menu</button></div></dialog>
+
+<div id="finish" hidden>
+  <div id="split"><span class="l">Before</span><span class="r">After</span><button id="grab" aria-label="Drag to compare before and after"></button></div>
+  <section><h2>Spotless.</h2><p id="f-text"></p><div class="row"><button class="go" id="again">Wash another</button><button class="link" id="f-view" hidden></button><button class="link" id="photo">Save a photo</button></div></section>
+</div>
+</body>
+</html>
